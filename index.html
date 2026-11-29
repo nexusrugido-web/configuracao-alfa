@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Configuração Alfa | 4 semanas para sair do modo passivo</title>
+<meta name="description" content="Uma jornada de 4 semanas para reconfigurar hábitos, postura, mentalidade e presença masculina.">
+<meta property="og:title" content="Configuração Alfa">
+<meta property="og:description" content="Você não precisa de mais motivação. Precisa de outra configuração.">
+<meta name="theme-color" content="#070605">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Big+Shoulders+Display:wght@800;900&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070605;--bg2:#100d09;--ink:#f6efe2;--soft:#b9ad98;--gold:#e9ab2e;--line:#352a18;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;color:var(--ink);font:400 18px/1.6 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;text-transform:uppercase;line-height:.95;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(44px,6.4vw,88px)}
+h3{font-size:30px}
+em{font-family:"Instrument Serif",Georgia,serif;font-weight:400;text-transform:none;color:var(--gold);letter-spacing:-.02em}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+::selection{background:var(--gold);color:#000}
+#palco{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+section,footer{position:relative;z-index:1;padding:clamp(80px,10vw,150px) max(5vw,20px)}
+.solido{background:var(--bg)}
+.tom{background:var(--bg2)}
+.dentro{max-width:1200px;margin:auto}
+.lead{color:var(--soft);font-size:20px;max-width:60ch}
+.btn{display:inline-block;border:0;background:var(--gold);color:#120c02;font:700 18px/1.2 Archivo,sans-serif;padding:20px 32px;text-decoration:none;text-align:center;cursor:pointer;transition:background .2s}
+.btn:hover{background:#ffd06b}
+.nota{color:var(--soft);font-size:15px}
+
+.topo{position:absolute;z-index:3;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:22px max(5vw,20px)}
+.topo b{font:900 24px "Big Shoulders Display",Impact,sans-serif;text-transform:uppercase;color:var(--gold)}
+.topo a{color:var(--ink);font-size:16px;font-weight:600;padding:10px 0}
+#hero{min-height:100svh;padding-block:84px 30px;overflow:hidden;display:flex;align-items:center}
+#hero .dentro{width:100%;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center}
+.texto{position:relative;z-index:2}
+h1{font-size:clamp(48px,min(5.9vw,10.4vh),104px);line-height:.92}
+.texto p.lead{margin:20px 0 24px;max-width:46ch;color:#ddd2bf}
+.texto .nota{margin-top:18px}
+.foto{position:relative;align-self:center}
+.foto img{width:118%;max-width:none;margin-left:-12%}
+.foto::after{content:"";position:absolute;inset:72% -14% -1px;background:linear-gradient(transparent,var(--bg) 92%)}
+.foto .ancora{position:absolute;inset:-4% -8% 2% -8%;z-index:-1}
+
+.duas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(40px,6vw,90px);align-items:start}
+.duas>div:first-child .lead{margin-top:26px}
+.teste label{display:flex;gap:18px;align-items:flex-start;padding:18px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.teste label:hover{color:var(--gold)}
+.teste input{appearance:none;flex:none;width:26px;height:26px;margin:2px 0 0;border:2px solid #8b7750}
+.teste input:checked{background:var(--gold);border-color:var(--gold);box-shadow:inset 0 0 0 4px var(--bg)}
+.teste output{display:block;margin-top:28px;font-size:20px;color:var(--gold);min-height:3.2em}
+
+.ciclo{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px;margin:60px 0}
+.ciclo li{border-top:3px solid var(--line);padding-top:20px;color:var(--soft)}
+.ciclo li h3{color:var(--ink);margin-bottom:10px}
+.ciclo li:last-child{border-color:var(--gold)}
+.virada{font-size:clamp(24px,3vw,38px);line-height:1.3;max-width:26em}
+
+#semanas{padding-block:0}
+#semanas .cab{padding-block:130px 40px}
+#semanas .cab .lead{margin-top:24px}
+.trilho{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5vw}
+.fixo{position:sticky;top:0;height:100vh;grid-column:2;grid-row:1;display:grid;place-items:center}
+.fixo .ancora{position:absolute;inset:8% 0}
+.fixo p{font:900 clamp(110px,15vw,220px)/1 "Big Shoulders Display",Impact,sans-serif;color:var(--gold)}
+.passos{grid-column:1;grid-row:1}
+.passos li{min-height:78vh;display:flex;flex-direction:column;justify-content:center;gap:18px}
+.passos h3{font-size:clamp(64px,9vw,128px)}
+.passos span{color:var(--gold);font-weight:600}
+.passos p{font-size:22px;line-height:1.45;max-width:26em}
+.passos p+p{font-size:18px;color:var(--soft)}
+
+.compara{width:100%;border-collapse:collapse;margin-top:56px;text-align:left}
+.compara th,.compara td{padding:22px 24px 22px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.compara thead th{font-size:16px;color:var(--soft);font-weight:600}
+.compara tbody th{font-weight:600;width:26%}
+.compara td:nth-child(2){color:var(--soft)}
+.compara td:last-child,.compara thead th:last-child{background:#1c1407;padding-left:24px}
+
+.estudos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px;margin:56px 0 34px}
+.estudos b{display:block;font:900 clamp(64px,7vw,100px)/1 "Big Shoulders Display",Impact,sans-serif;color:var(--gold);margin-bottom:14px}
+.estudos p+p{margin-top:10px;font-size:15px;color:var(--soft)}
+.lista li{padding:16px 0;border-bottom:1px solid var(--line)}
+.lista h3{margin-bottom:14px}
+
+#oferta .caixa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);border:1px solid #7a5717;background:#000}
+#oferta .capa{display:grid;place-items:center;padding:24px;border-right:1px solid var(--line)}
+#oferta .info{padding:clamp(28px,4vw,56px)}
+#oferta h2{margin-bottom:24px;font-size:clamp(44px,5vw,68px)}
+.preco{font:900 clamp(84px,9vw,124px)/1 "Big Shoulders Display",Impact,sans-serif;color:var(--gold);margin:30px 0 6px}
+#oferta .btn{width:100%;margin:22px 0 14px}
+.garantia{margin-top:70px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,5vw,70px);align-items:center}
+.garantia strong{font:900 clamp(110px,16vw,220px)/.8 "Big Shoulders Display",Impact,sans-serif;color:var(--gold)}
+.garantia h3{font-size:clamp(34px,4vw,54px);margin-bottom:14px}
+
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:24px 0;font-size:20px;font-weight:600;display:flex;justify-content:space-between;gap:24px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-size:28px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--soft);padding-bottom:26px;max-width:62ch}
+#final .opcoes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);margin:56px 0 44px}
+#final .opcoes p{padding:clamp(26px,4vw,52px);font-size:22px;border:1px solid var(--line);color:var(--soft)}
+#final .opcoes p:last-child{background:var(--gold);color:#160f02;font-size:26px;font-weight:600;line-height:1.35}
+footer{padding-block:50px 110px;background:#000}
+footer p+p{margin-top:12px}
+/* opacity .99: opaca, o Chrome corta um pedaço do canvas 3D */
+.barra{position:fixed;opacity:.99;z-index:5;bottom:0;left:0;right:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#000;border-top:1px solid var(--line)}
+.barra .btn{width:100%;padding:16px}
+@media(min-width:801px){.barra{display:none}footer{padding-bottom:50px}}
+@media(max-width:800px){
+body{font-size:17px}
+#hero{padding-block:72px 24px}
+#hero .dentro,.duas,.estudos,#oferta .caixa,#final .opcoes{grid-template-columns:minmax(0,1fr)}
+.foto{grid-row:1;width:min(60vw,27svh);margin:0 auto 6px}
+.foto img{width:100%;margin:0}
+h1{font-size:clamp(32px,min(11.6vw,6.6svh),84px)}
+.texto p.lead{font-size:17px;line-height:1.5;margin:14px 0 18px}
+#oferta h2{font-size:clamp(36px,11vw,68px)}
+.texto .btn{width:100%;padding:17px 10px}
+.ciclo{grid-template-columns:repeat(2,minmax(0,1fr))}
+.trilho{display:block}
+.fixo{height:38svh;background:linear-gradient(var(--bg) 88%,transparent);z-index:1}
+.fixo .ancora{inset:24px 0 34px}
+.fixo p{font-size:min(17svh,120px)}
+.passos li{min-height:62svh;gap:14px;padding-block:20px 40px}
+.passos h3{font-size:clamp(54px,17vw,120px)}
+.passos p{font-size:20px}
+#semanas .cab{padding-block:80px 10px}
+h1,h2{line-height:1.02}
+.estudos{gap:40px}
+.ciclo{gap:32px 20px;margin:40px 0}
+#oferta .btn{padding-inline:12px}
+#oferta .info{padding:28px 20px 32px}
+.garantia{gap:28px}
+summary{font-size:18px}
+#final .btn{width:100%}
+html{scroll-padding-top:0;-webkit-text-size-adjust:100%}
+.btn,label,summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.compara thead{display:none}
+.compara tr,.compara th,.compara td{display:block;width:auto!important;border:0}
+.compara tbody th{padding:26px 0 8px;font-size:20px}
+.compara td{padding:10px 16px!important}
+.compara td::before{content:attr(data-l) ": ";font-weight:700}
+#oferta .capa{border:0;padding:0}
+.garantia{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="palco" aria-hidden="true"></canvas>
+<header class="topo"><b>Configuração Alfa</b><a href="#oferta">Quero entrar</a></header>
+<main>
+<section id="hero">
+  <div class="dentro">
+    <div class="texto">
+      <h1>Você não precisa de mais motivação. Precisa de outra <em>configuração.</em></h1>
+      <p class="lead">Uma jornada de 4 semanas para sair do modo passivo, reconstruir seus hábitos e voltar a ser o homem que decide rápido, age sem hesitar e sustenta pressão.</p>
+      <a class="btn" href="#oferta">Começar minha reconfiguração</a>
+      <p class="nota">Garantia de <span data-garantia>7</span> dias. Compra segura pela Hotmart.</p>
+    </div>
+    <div class="foto"><div class="ancora"></div><img src="homem.webp" width="760" height="795" alt="Homem de perfil olhando para o alto, sob luz dourada"></div>
+  </div>
+</section>
+
+<section class="solido">
+  <div class="dentro duas">
+    <div>
+      <h2>Seja honesto: isso foi a sua <em>semana?</em></h2>
+      <p class="lead">Ninguém está vendo. Marque o que aconteceu com você nos últimos 7 dias.</p>
+    </div>
+    <form class="teste" id="teste">
+      <label><input type="checkbox">Acordei cansado e já comecei o dia no celular.</label>
+      <label><input type="checkbox">Empurrei para amanhã algo que eu sabia que precisava fazer.</label>
+      <label><input type="checkbox">Fiquei quieto quando devia ter falado.</label>
+      <label><input type="checkbox">Pensei tanto numa decisão que acabei não decidindo.</label>
+      <label><input type="checkbox">Perdi a cabeça, ou travei, por causa de pressão.</label>
+      <label><input type="checkbox">Prometi mudar e não passei do terceiro dia.</label>
+      <output aria-live="polite">Marque acima. O resultado aparece aqui.</output>
+    </form>
+  </div>
+</section>
+
+<section class="tom">
+  <div class="dentro">
+    <h2>O problema não é falta de vontade. É o <em>ciclo.</em></h2>
+    <ol class="ciclo">
+      <li><h3>Promessa</h3>Você assiste a um vídeo, se inflama e jura que segunda-feira começa.</li>
+      <li><h3>Pico</h3>Dois ou três dias fortes. Academia, dieta, despertador às cinco.</li>
+      <li><h3>Queda</h3>Vem uma noite ruim, um problema no trabalho. A vontade some e nada segura você.</li>
+      <li><h3>Culpa</h3>Você se chama de fraco. E espera a próxima onda de motivação para recomeçar.</li>
+    </ol>
+    <p class="virada">A cada volta, você confia um pouco menos na própria palavra. É isso que drena a sua presença. Para quebrar o ciclo, você precisa de uma rotina que continue de pé <em>quando a vontade acaba.</em></p>
+  </div>
+</section>
+
+<section id="semanas">
+  <div class="dentro cab">
+    <h2>Quatro semanas. Uma ordem <em>que faz sentido.</em></h2>
+    <p class="lead">Quase todo homem tenta construir força em cima dos mesmos hábitos que o enfraquecem. A Configuração Alfa começa pelo contrário: primeiro limpa, depois constrói.</p>
+  </div>
+  <div class="dentro trilho">
+    <div class="fixo" aria-hidden="true"><div class="ancora"></div><p id="num">1</p></div>
+    <ol class="passos">
+      <li><span>Semana 1</span><h3>Reset</h3><p>Elimine os hábitos que destroem testosterona, energia e clareza mental.</p><p>Você para de vazar energia antes de tentar ganhar mais.</p></li>
+      <li><span>Semana 2</span><h3>Forja</h3><p>Construa força, impulso e estabilidade emocional.</p><p>Com o terreno limpo, a disciplina deixa de depender do humor do dia.</p></li>
+      <li><span>Semana 3</span><h3>Dominância</h3><p>Desenvolva confiança, magnetismo e postura dominante.</p><p>Dominância aqui é domínio de si: voz firme, limite claro, cabeça no lugar.</p></li>
+      <li><span>Semana 4</span><h3>Integração</h3><p>Consolide a nova identidade masculina.</p><p>O que era esforço vira padrão. Você termina com um jeito de viver para continuar.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="tom">
+  <div class="dentro">
+    <h2>O que muda é o que você <em>faz.</em></h2>
+    <table class="compara">
+      <thead><tr><th>Quando acontece</th><th>Modo passivo</th><th>Configuração Alfa</th></tr></thead>
+      <tbody>
+        <tr><th>O despertador toca</th><td data-l="Modo passivo">Soneca, celular, pressa.</td><td data-l="Configuração Alfa">Levanta e já sabe o primeiro passo.</td></tr>
+        <tr><th>Surge uma decisão difícil</th><td data-l="Modo passivo">Pede dez opiniões e adia.</td><td data-l="Configuração Alfa">Avalia, escolhe e assume.</td></tr>
+        <tr><th>Alguém passa do limite</th><td data-l="Modo passivo">Engole agora, explode depois.</td><td data-l="Configuração Alfa">Fala na hora, com firmeza e sem gritar.</td></tr>
+        <tr><th>A pressão aumenta</th><td data-l="Modo passivo">Trava ou perde o controle.</td><td data-l="Configuração Alfa">Respira, sustenta e age.</td></tr>
+        <tr><th>Um dia dá errado</th><td data-l="Modo passivo">Larga tudo e espera segunda.</td><td data-l="Configuração Alfa">Retoma no dia seguinte.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="solido">
+  <div class="dentro">
+    <h2>Por que rotina vence <em>motivação</em></h2>
+    <div class="estudos">
+      <div><b>10–15%</b><p>foi a queda de testosterona durante o dia em homens jovens e saudáveis após uma semana dormindo 5 horas por noite. Hábito mexe com o corpo.</p><p>Leproult e Van Cauter, JAMA, 2011. Estudo com 10 homens.</p></div>
+      <div><b>94 testes</b><p>reunidos numa análise mostraram que definir quando, onde e como agir aumenta a chance de cumprir uma meta, em comparação com só ter a intenção.</p><p>Gollwitzer e Sheeran, 2006.</p></div>
+      <div><b>66 dias</b><p>foi o tempo médio para um hábito ficar automático. Falhar um dia não arruinou o processo. Ser muito inconsistente, sim.</p><p>Lally e colegas, UCL, 2010. Variação de 18 a 254 dias.</p></div>
+    </div>
+    <p class="nota">São pesquisas independentes sobre sono e hábitos. Elas não testaram a Configuração Alfa.</p>
+  </div>
+</section>
+
+<section class="tom">
+  <div class="dentro">
+    <h2>Não é para todo <em>homem.</em></h2>
+    <div class="duas" style="margin-top:56px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))">
+      <ul class="lista"><li><h3 style="color:var(--gold)">Entre se você</h3>Cansou de recomeçar toda segunda-feira.</li><li>Quer direção clara, semana a semana.</li><li>Está disposto a cortar o que te enfraquece.</li><li>Quer mais presença sem virar um personagem.</li></ul>
+      <ul class="lista"><li><h3>Fique de fora se você</h3>Procura resultado sem mudar nada.</li><li>Quer mais um vídeo para se sentir bem por uma hora.</li><li>Acha que ser dominante é humilhar os outros.</li><li>Precisa de tratamento médico ou psicológico. Nesse caso, procure um profissional primeiro.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="solido" id="oferta">
+  <div class="dentro">
+    <div class="caixa">
+      <div class="capa"><img src="capa.webp" width="900" height="900" loading="lazy" alt="Capa da Configuração Alfa"></div>
+      <div class="info">
+        <h2>Rotina Reconfiguração Alfa</h2>
+        <ul class="lista">
+          <li>A jornada completa de 4 semanas: Reset, Forja, Dominância e Integração</li>
+          <li>Como aumentar confiança e dominância natural</li>
+          <li>Como eliminar procrastinação e hesitação</li>
+          <li>Como transmitir mais presença e firmeza</li>
+          <li>Como desenvolver foco, disciplina e impulso</li>
+        </ul>
+        <p class="preco" id="preco">R$ 197</p>
+        <p class="nota">Pagamento único. Você vê as condições de parcelamento na Hotmart.</p>
+        <a class="btn" id="comprar" href="#oferta">Entrar na Configuração Alfa</a>
+        <p class="nota" id="aviso" role="status">Compra processada com segurança pela Hotmart.</p>
+      </div>
+    </div>
+    <div class="garantia">
+      <strong data-garantia>7</strong>
+      <div><h3>Dias de garantia. O risco fica com a gente.</h3><p class="lead">Entre, conheça o conteúdo e comece o Reset. Se dentro do prazo você achar que não é para você, peça o reembolso pela Hotmart e receba seu dinheiro de volta.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="tom">
+  <div class="dentro duas">
+    <h2>Antes de você <em>decidir</em></h2>
+    <div>
+      <details open><summary>Já tentei mudar e sempre desisto. Por que agora seria diferente?</summary><p>Porque você não vai tentar mudar tudo de uma vez. Cada semana tem um foco e prepara a seguinte. E falhar um dia não significa voltar ao zero: você retoma de onde parou.</p></details>
+      <details><summary>Em quanto tempo vejo diferença?</summary><p>Depende do seu ponto de partida e do quanto você executa. São 4 semanas de jornada, mas um hábito pode levar mais tempo para ficar automático. Por isso a última semana é de Integração: ela prepara você para continuar.</p></details>
+      <details><summary>Preciso tomar algum suplemento?</summary><p>Não. A Configuração Alfa trabalha hábitos, postura, mentalidade e presença. Nenhum suplemento faz parte desta compra.</p></details>
+      <details><summary>Isso é conteúdo motivacional?</summary><p>Não. É uma rotina de mudança física, mental e comportamental, com uma etapa definida para cada semana.</p></details>
+      <details><summary>Como funciona a garantia?</summary><p>Você tem <span data-garantia>7</span> dias para pedir o reembolso pela própria Hotmart.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="solido" id="final">
+  <div class="dentro">
+    <h2>Daqui a 4 semanas, você vai estar em <em>algum lugar.</em></h2>
+    <div class="opcoes"><p>No mesmo ciclo: outra promessa, outra segunda-feira, a mesma versão de você.</p><p>Ou quatro semanas depois do Reset, com a palavra firme, a rotina de pé e o comando da própria vida de volta nas mãos.</p></div>
+    <a class="btn" href="#oferta">Escolho a Configuração Alfa</a>
+  </div>
+</section>
+</main>
+<footer><div class="dentro nota"><p>© 2026 Configuração Alfa. Todos os direitos reservados.</p><p>Conteúdo educativo. Não substitui acompanhamento médico, psicológico ou nutricional. Os resultados variam conforme a pessoa e a execução.</p></div></footer>
+<div class="barra" id="barra" hidden><a class="btn" href="#oferta">Começar minha reconfiguração</a></div>
+
+<script>
+// EDITE AQUI: preço, link da Hotmart e dias de garantia (igual ao cadastrado na Hotmart)
+const OFERTA = { preco: 'R$ 197', checkout: 'https://pay.hotmart.com/E108720083R?checkoutMode=10', garantia: 7 };
+
+preco.textContent = OFERTA.preco;
+document.querySelectorAll('[data-garantia]').forEach(e => e.textContent = OFERTA.garantia);
+if (OFERTA.checkout) comprar.href = OFERTA.checkout;
+else comprar.onclick = e => { e.preventDefault(); aviso.textContent = 'Falta colocar o link da Hotmart nesta página.'; };
+
+function resultado(n) {
+  if (n === 0) return 'Marque acima. O resultado aparece aqui.';
+  if (n <= 2) return `${n} de 6. Você ainda tem o comando, mas ele está vazando. É a melhor hora para corrigir.`;
+  if (n <= 4) return `${n} de 6. O modo passivo já está decidindo por você em boa parte do dia.`;
+  return `${n} de 6. Você está no automático. E isso tem conserto: começa pelo Reset.`;
+}
+console.assert([0, 2, 3, 5].map(resultado).every((t, i, a) => a.indexOf(t) === i), 'faixas do teste');
+teste.onchange = () => teste.querySelector('output').textContent = resultado(teste.querySelectorAll(':checked').length);
+teste.onsubmit = e => e.preventDefault();
+
+// Barra do celular: some no topo e enquanto a oferta está na tela
+const visiveis = new Set();
+const olho = new IntersectionObserver(es => {
+  es.forEach(e => visiveis[e.isIntersecting ? 'add' : 'delete'](e.target));
+  barra.hidden = visiveis.size > 0;
+  barra.style.display = barra.hidden ? 'none' : '';
+});
+const final = document.getElementById('final');
+olho.observe(hero); olho.observe(oferta); olho.observe(final);
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+// Anel dourado da capa em 3D: 4 arcos, um por semana. Sem WebGL a página segue inteira.
+const canvas = document.getElementById('palco');
+const r = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+r.setPixelRatio(Math.min(devicePixelRatio, innerWidth > 800 ? 2 : 1.5));
+r.toneMapping = THREE.ACESFilmicToneMapping;
+const cena = new THREE.Scene();
+cena.environment = new THREE.PMREMGenerator(r).fromScene(new RoomEnvironment(), .03).texture;
+const cam = new THREE.OrthographicCamera(-1, 1, 1, -1, -2000, 2000);
+const anel = new THREE.Group();
+const luz = new THREE.DirectionalLight(0xffd080, 4);
+luz.position.set(2, 3, 4);
+cena.add(anel, luz);
+const arcos = [0, 1, 2, 3].map(i => {
+  const m = new THREE.Mesh(
+    new THREE.TorusGeometry(1, .045, 24, 90, Math.PI / 2 - .07),
+    new THREE.MeshStandardMaterial({ color: 0xe9a528, metalness: 1, roughness: .22, emissive: 0xff9a10, emissiveIntensity: 0 }));
+  m.rotation.z = Math.PI / 2 - (i + 1) * Math.PI / 2 + .035;
+  anel.add(m);
+  return m;
+});
+const ancoras = [...document.querySelectorAll('.ancora')];
+const passos = [...document.querySelectorAll('.passos li')];
+const num = document.getElementById('num');
+const parado = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const apagado = new THREE.Color(0x3a2a12), aceso = new THREE.Color(0xe9a528);
+
+function medir() {
+  const w = canvas.clientWidth, h = canvas.clientHeight;
+  r.setSize(w, h, false);
+  cam.left = -w / 2; cam.right = w / 2; cam.top = h / 2; cam.bottom = -h / 2;
+  cam.updateProjectionMatrix();
+}
+addEventListener('resize', medir);
+medir();
+
+r.setAnimationLoop(t => {
+  const i = ancoras.findIndex(a => { const b = a.getBoundingClientRect(); return b.bottom > 0 && b.top < innerHeight; });
+  if (i < 0 && !anel.visible) return;
+  anel.visible = i >= 0;
+  // no celular o texto passa por baixo do painel fixo, então o anel sobe para a frente dele
+  canvas.style.zIndex = i === 1 && innerWidth <= 800 ? 2 : 0;
+  if (i >= 0) {
+    const b = ancoras[i].getBoundingClientRect();
+    anel.position.set(b.left + b.width / 2 - canvas.clientWidth / 2, canvas.clientHeight / 2 - b.top - b.height / 2, 0);
+    anel.scale.setScalar(Math.min(b.width, b.height) * .47);
+    const s = parado ? 0 : t / 1000;
+    anel.rotation.set(Math.sin(s * .6) * .16, Math.sin(s * .45) * .28, 0);
+    const linha = innerHeight * (innerWidth > 800 ? .55 : .7);
+    const feitos = i === 0 ? 4 : Math.max(1, passos.filter(p => p.getBoundingClientRect().top < linha).length);
+    if (i) num.textContent = feitos;
+    arcos.forEach((a, k) => {
+      const on = k < feitos;
+      a.material.color.lerp(on ? aceso : apagado, .1);
+      a.material.emissiveIntensity += ((on ? .35 : 0) - a.material.emissiveIntensity) * .1;
+    });
+  }
+  r.render(cena, cam);
+});
+</script>
+</body>
+</html>
